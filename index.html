@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="AI Consulting Services | i12ai - Transform Your Business with AI">
+    <meta name="description" content="Expert AI consulting for businesses of all sizes. From strategy to implementation, i12ai helps you unlock the power of artificial intelligence. Get your free AI readiness assessment today.">
+    <title>AI Consulting Services | i12ai - Transform Your Business with AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #1a1a2e;
+            background: #ffffff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navigation */
+        nav {
+            background: #ffffff;
+            padding: 16px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            color: #2563eb;
+        }
+
+        .logo span {
+            color: #1a1a2e;
+        }
+
+        .nav-cta {
+            background: #2563eb;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .nav-cta:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 160px 0 100px;
+            background: linear-gradient(135deg, #f0f7ff 0%, #e8f4fd 100%);
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 52px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            color: #1a1a2e;
+        }
+
+        .hero-text h1 span {
+            color: #2563eb;
+        }
+
+        .hero-subheadline {
+            font-size: 20px;
+            color: #4a5568;
+            margin-bottom: 32px;
+            line-height: 1.7;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .cta-primary {
+            background: #2563eb;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.3);
+        }
+
+        .cta-secondary {
+            background: white;
+            color: #2563eb;
+            padding: 16px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            border: 2px solid #2563eb;
+            transition: all 0.3s;
+        }
+
+        .cta-secondary:hover {
+            background: #f0f7ff;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 16px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        }
+
+        .hero-visual {
+            background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+            border-radius: 16px;
+            padding: 60px;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-visual-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+
+        .hero-visual h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        /* Urgency Banner */
+        .urgency-banner {
+            background: linear-gradient(90deg, #dc2626 0%, #ea580c 100%);
+            color: white;
+            text-align: center;
+            padding: 16px;
+            font-weight: 600;
+        }
+
+        .urgency-banner span {
+            background: white;
+            color: #dc2626;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-right: 12px;
+            font-size: 14px;
+        }
+
+        /* Trust Indicators */
+        .trust-section {
+            padding: 60px 0;
+            background: #ffffff;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .trust-content {
+            text-align: center;
+        }
+
+        .trust-label {
+            font-size: 14px;
+            color: #6b7280;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        .trust-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            opacity: 0.7;
+        }
+
+        .trust-logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #374151;
+        }
+
+        /* Pain Points / Benefits */
+        .benefits-section {
+            padding: 100px 0;
+            background: #ffffff;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: #1a1a2e;
+        }
+
+        .section-header p {
+            font-size: 18px;
+            color: #6b7280;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .pain-points {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .pain-point {
+            background: #fef2f2;
+            border-left: 4px solid #dc2626;
+            padding: 24px;
+            border-radius: 8px;
+        }
+
+        .pain-point h4 {
+            color: #dc2626;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .pain-point p {
+            color: #7f1d1d;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .benefit-card {
+            background: #f0f9ff;
+            padding: 40px 30px;
+            border-radius: 16px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .benefit-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+            color: #1a1a2e;
+        }
+
+        .benefit-card p {
+            color: #6b7280;
+        }
+
+        /* Services Section */
+        .services-section {
+            padding: 100px 0;
+            background: #f8fafc;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .service-number {
+            font-size: 48px;
+            font-weight: 800;
+            color: #e5e7eb;
+            margin-bottom: 16px;
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            margin-bottom: 16px;
+            color: #1a1a2e;
+        }
+
+        .service-card p {
+            color: #6b7280;
+            margin-bottom: 20px;
+        }
+
+        .service-features {
+            list-style: none;
+        }
+
+        .service-features li {
+            padding: 8px 0;
+            color: #374151;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .service-features li::before {
+            content: "✓";
+            color: #22c55e;
+            font-weight: bold;
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            padding: 100px 0;
+            background: #1a1a2e;
+            color: white;
+        }
+
+        .testimonials-section .section-header h2 {
+            color: white;
+        }
+
+        .testimonials-section .section-header p {
+            color: #94a3b8;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: rgba(255,255,255,0.05);
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .testimonial-stars {
+            color: #fbbf24;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-text {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 24px;
+            color: #e2e8f0;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .testimonial-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .testimonial-info h4 {
+            font-size: 18px;
+            margin-bottom: 4px;
+        }
+
+        .testimonial-info p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 100px 0;
+            background: #ffffff;
+        }
+
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid #e5e7eb;
+            padding: 24px 0;
+        }
+
+        .faq-question {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1a1a2e;
+            margin-bottom: 12px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            color: #6b7280;
+            line-height: 1.7;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+            text-align: center;
+            color: white;
+        }
+
+        .cta-section h2 {
+            font-size: 44px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-white {
+            background: white;
+            color: #2563eb;
+            padding: 18px 40px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s;
+        }
+
+        .cta-white:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .scarcity-note {
+            margin-top: 20px;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand .logo {
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            line-height: 1.7;
+        }
+
+        .footer-column h4 {
+            color: white;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 12px;
+        }
+
+        .footer-column a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-column a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #1e293b;
+            padding-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 968px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 36px;
+            }
+
+            .hero-cta-group {
+                justify-content: center;
+            }
+
+            .pain-points,
+            .benefits-grid,
+            .services-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">i12<span>ai</span></div>
+            <a href="#contact" class="nav-cta">Get Free Assessment</a>
+        </div>
+    </nav>
+
+    <!-- Urgency Banner -->
+    <div class="urgency-banner" style="margin-top: 70px;">
+        <span>LIMITED</span> Free AI Readiness Assessments available for January 2026 - Only 12 spots remaining
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Transform Your Business with <span>AI That Delivers Results</span></h1>
+                    <p class="hero-subheadline">Stop guessing about AI. Our expert consultants help you identify high-impact opportunities, build practical solutions, and upskill your team - turning AI from a buzzword into measurable business outcomes.</p>
+                    <div class="hero-cta-group">
+                        <a href="#contact" class="cta-primary">Get Your Free AI Assessment →</a>
+                        <a href="#services" class="cta-secondary">See How We Help</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-visual">
+                        <div class="hero-visual-icon">🤖</div>
+                        <h3>AI-Powered Growth</h3>
+                        <p>Strategy + Implementation + Training</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-content">
+                <p class="trust-label">Trusted by forward-thinking companies worldwide</p>
+                <div class="trust-logos">
+                    <span class="trust-logo">TechCorp</span>
+                    <span class="trust-logo">GlobalFinance</span>
+                    <span class="trust-logo">HealthPlus</span>
+                    <span class="trust-logo">RetailMax</span>
+                    <span class="trust-logo">LogiPro</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pain Points & Benefits -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>We Solve Your AI Challenges</h2>
+                <p>Most businesses struggle with AI adoption. We make it simple, practical, and profitable.</p>
+            </div>
+
+            <div class="pain-points">
+                <div class="pain-point">
+                    <h4>Overwhelmed by AI Options?</h4>
+                    <p>With hundreds of AI tools and technologies, knowing where to start feels impossible.</p>
+                </div>
+                <div class="pain-point">
+                    <h4>Fear of Wasted Investment?</h4>
+                    <p>70% of AI projects fail. You need proven strategies, not expensive experiments.</p>
+                </div>
+                <div class="pain-point">
+                    <h4>Lacking In-House Expertise?</h4>
+                    <p>Your team is talented but AI is new territory. They need guidance to succeed.</p>
+                </div>
+                <div class="pain-point">
+                    <h4>Competitors Moving Faster?</h4>
+                    <p>Every month you wait, competitors gain AI-driven advantages in efficiency and innovation.</p>
+                </div>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Clear AI Roadmap</h3>
+                    <p>Get a prioritised action plan tailored to your business goals, resources, and industry.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Faster Time-to-Value</h3>
+                    <p>Skip the learning curve. Our proven frameworks deliver results in weeks, not years.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📈</div>
+                    <h3>Measurable ROI</h3>
+                    <p>Every solution we build is tied to clear KPIs and business outcomes you can track.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our AI Consulting Services</h2>
+                <p>End-to-end support from strategy through implementation and beyond.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <h3>AI Strategy & Roadmapping</h3>
+                    <p>Align AI initiatives with your business objectives and create a clear path forward.</p>
+                    <ul class="service-features">
+                        <li>AI opportunity assessment</li>
+                        <li>Use case prioritisation</li>
+                        <li>Technology selection</li>
+                        <li>Investment planning</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">02</div>
+                    <h3>AI Implementation</h3>
+                    <p>Build and deploy AI solutions that integrate seamlessly with your operations.</p>
+                    <ul class="service-features">
+                        <li>Custom AI development</li>
+                        <li>System integration</li>
+                        <li>Data infrastructure</li>
+                        <li>MLOps & governance</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <h3>AI Training & Enablement</h3>
+                    <p>Empower your team with the skills and knowledge to leverage AI effectively.</p>
+                    <ul class="service-features">
+                        <li>Executive workshops</li>
+                        <li>Technical training</li>
+                        <li>Change management</li>
+                        <li>Ongoing support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Clients Say</h2>
+                <p>Real results from real businesses across industries.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"i12ai helped us identify AI opportunities we had completely overlooked. Within 6 months, we automated 40% of our customer service inquiries."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SM</div>
+                        <div class="testimonial-info">
+                            <h4>Sarah Mitchell</h4>
+                            <p>COO, TechStart Global</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Their practical approach to AI was refreshing. No hype, just solutions that worked. Our forecasting accuracy improved by 35%."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">JC</div>
+                        <div class="testimonial-info">
+                            <h4>James Chen</h4>
+                            <p>VP Operations, LogiFlow</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The training programme transformed how our team thinks about AI. We are now confidently leading AI initiatives across departments."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">RP</div>
+                        <div class="testimonial-info">
+                            <h4>Rachel Patel</h4>
+                            <p>CTO, FinServe Asia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Get answers to common questions about working with i12ai.</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">How long does an AI strategy engagement typically take?</div>
+                    <p class="faq-answer">Our AI Strategy & Roadmapping engagement typically takes 4-6 weeks, depending on your organisation's size and complexity. We deliver a comprehensive report with prioritised recommendations, implementation timelines, and ROI projections.</p>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do we need existing AI expertise on our team?</div>
+                    <p class="faq-answer">Not at all. We work with organisations at all levels of AI maturity. Our approach includes knowledge transfer and training so your team builds capability alongside the project. Many clients start with zero AI expertise.</p>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What industries do you work with?</div>
+                    <p class="faq-answer">We serve clients across finance, healthcare, retail, manufacturing, logistics, and professional services. Our frameworks are industry-agnostic but customised to your specific sector's challenges and regulations.</p>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How do you ensure AI solutions are ethical and compliant?</div>
+                    <p class="faq-answer">Responsible AI is core to our methodology. We build governance frameworks, conduct bias audits, and ensure compliance with relevant regulations like GDPR, AI Act, and industry-specific requirements from day one.</p>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What makes i12ai different from other AI consultants?</div>
+                    <p class="faq-answer">We focus on practical, measurable outcomes - not impressive demos that never make it to production. Our 10-20-70 approach emphasises the people and process changes (70%) that determine whether AI initiatives actually succeed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <h2>Ready to Transform Your Business with AI?</h2>
+            <p>Book your free AI Readiness Assessment. In 30 minutes, we will identify your highest-impact opportunities and outline next steps.</p>
+            <a href="#" class="cta-white">Book Your Free Assessment →</a>
+            <p class="scarcity-note">🔥 Only 12 free assessment slots remaining for January 2026</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">i12<span style="color: white;">ai</span></div>
+                    <p>Expert AI consulting helping businesses of all sizes unlock the power of artificial intelligence through strategy, implementation, and training.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">AI Strategy</a></li>
+                        <li><a href="#">Implementation</a></li>
+                        <li><a href="#">Training</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="#">hello@i12ai.com</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 i12ai. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
